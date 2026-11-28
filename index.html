@@ -22,6 +22,8 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav">
       <a href="#plugins" data-i18n="navPlugins">Plugins</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#galeria">Galeria</a>
       <a href="#divulgue">Divulgue</a>
       <a href="#about" data-i18n="navAbout">Sobre</a>
       <a href="https://www.instagram.com/leandrone_x/" target="_blank" rel="noopener">Instagram ↗</a>
@@ -130,6 +132,63 @@
     </section>
 
 
+
+    <section class="downloads-section wrap" id="downloads">
+      <div class="section-heading">
+        <div><div class="eyebrow">CENTRAL DE DOWNLOADS</div><h2>Encontre seus plugins</h2></div>
+        <span class="section-count">03 PROJETOS</span>
+      </div>
+      <p class="downloads-intro">Acesse os arquivos, versões disponíveis e instruções de cada ferramenta. Quando houver uma versão compilada publicada, ela ficará indicada na página de versões do projeto.</p>
+      <div class="downloads-grid">
+        <article class="download-card">
+          <div class="download-icon">▦</div>
+          <span class="pill">WINDOWS · FFGL</span>
+          <h3>Máscara MultiPainel</h3>
+          <p>Crie painéis e máscaras com ajustes individuais para composições visuais no Resolume Arena.</p>
+          <div class="download-actions">
+            <a class="button button-primary" href="https://github.com/leandro878787/Mascara-MultiPainel" target="_blank" rel="noopener">Arquivos e instruções ↗</a>
+            <a class="text-link" href="https://github.com/leandro878787/Mascara-MultiPainel/releases" target="_blank" rel="noopener">Versões (Releases) ↗</a>
+          </div>
+        </article>
+        <article class="download-card">
+          <div class="download-icon">⌁</div>
+          <span class="pill">WINDOWS · ARENA 7.22</span>
+          <h3>OMT Receiver</h3>
+          <p>Receba um sinal de vídeo compatível com OMT no Resolume Arena usando uma fonte independente.</p>
+          <div class="download-actions">
+            <a class="button button-primary" href="https://github.com/leandro878787/OMT-Receiver" target="_blank" rel="noopener">Arquivos e instruções ↗</a>
+            <a class="text-link" href="https://github.com/leandro878787/OMT-Receiver/releases" target="_blank" rel="noopener">Versões (Releases) ↗</a>
+          </div>
+        </article>
+        <article class="download-card">
+          <div class="download-icon">♫</div>
+          <span class="pill">WINDOWS · VST2 · BETA</span>
+          <h3>MP3 Bridge</h3>
+          <p>Ferramenta beta para reproduzir arquivos MP3 por meio de um efeito de áudio VST2 no Resolume.</p>
+          <div class="download-actions">
+            <a class="button button-primary" href="https://github.com/leandroooooo/MP3-Bridge-Resolume/actions/workflows/build-vst2-probe.yml" target="_blank" rel="noopener">Compilações beta ↗</a>
+            <a class="text-link" href="https://github.com/leandroooooo/MP3-Bridge-Resolume" target="_blank" rel="noopener">Código-fonte ↗</a>
+          </div>
+        </article>
+      </div>
+      <p class="downloads-footnote">Confira sempre a compatibilidade e as instruções no repositório antes de instalar. Os links de Releases mostram versões publicadas; se ainda não houver uma versão, consulte os arquivos do projeto.</p>
+    </section>
+
+    <section class="community-gallery wrap" id="galeria">
+      <div class="showcase-heading">
+        <div class="eyebrow">VITRINE DA COMUNIDADE</div>
+        <h2>Galeria da Comunidade</h2>
+        <p>Um espaço para conhecer trabalhos de VJs, artistas visuais, criadores de mapping e desenvolvedores ligados ao universo audiovisual.</p>
+      </div>
+      <div class="gallery-empty">
+        <div class="gallery-empty-mark">✦</div>
+        <h3>Os primeiros trabalhos podem ser os seus.</h3>
+        <p>A galeria está começando. Envie seu projeto com um link para uma imagem ou vídeo. Depois da avaliação, os trabalhos selecionados poderão aparecer aqui.</p>
+        <a class="button button-primary" href="#divulgue">Enviar meu trabalho ↗</a>
+        <span>PUBLICAÇÃO SOMENTE APÓS APROVAÇÃO</span>
+      </div>
+    </section>
+
     <section class="showcase-section wrap" id="divulgue">
       <div class="showcase-heading">
         <div class="eyebrow">ESPAÇO DA COMUNIDADE</div>
@@ -165,6 +224,9 @@
           </label>
           <label>YouTube ou portfólio / site
             <input type="url" name="website" maxlength="250" placeholder="https://...">
+          </label>
+          <label>Link de imagem ou vídeo do trabalho (opcional)
+            <input type="url" name="media" maxlength="500" placeholder="https://...">
           </label>
           <input class="feedback-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button class="button button-primary" type="submit" id="showcaseSubmit">Enviar para avaliação ↗</button>
