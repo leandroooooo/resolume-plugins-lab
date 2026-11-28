@@ -209,3 +209,41 @@ body::before{
   body{animation:none}
   body::before{animation:none}
 }
+
+
+/* Movimento mais perceptível das luzes coloridas */
+body::before{
+  z-index:0;
+  inset:-35%;
+  opacity:.95;
+  filter:blur(54px) saturate(155%);
+  animation:liveVisualGlow 15s ease-in-out infinite alternate;
+  will-change:transform;
+}
+body > :not(.ambient){
+  position:relative;
+  z-index:1;
+}
+.ambient{
+  position:fixed;
+  z-index:0;
+  animation:ambientOrb 22s ease-in-out infinite alternate;
+  will-change:transform;
+}
+.ambient-a{opacity:.2}
+.ambient-b{opacity:.18;animation-delay:-9s}
+@keyframes liveVisualGlow{
+  0%{transform:translate3d(-7%,3%,0) scale(.88) rotate(-8deg)}
+  25%{transform:translate3d(5%,-5%,0) scale(1.08) rotate(5deg)}
+  50%{transform:translate3d(8%,5%,0) scale(.96) rotate(10deg)}
+  75%{transform:translate3d(-5%,8%,0) scale(1.12) rotate(-5deg)}
+  100%{transform:translate3d(6%,-3%,0) scale(.9) rotate(7deg)}
+}
+@keyframes ambientOrb{
+  0%{transform:translate3d(-35px,-20px,0) scale(.9)}
+  100%{transform:translate3d(65px,45px,0) scale(1.18)}
+}
+@media(prefers-reduced-motion:reduce){
+  body{animation:none}
+  body::before,.ambient{animation:none}
+}
