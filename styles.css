@@ -433,3 +433,12 @@ body::before{
     animation:none!important;filter:none!important;transform:none!important;opacity:1!important;
   }
 }
+
+
+/* Player da demonstracao do Mascara MultiPainel */
+.demo-video-frame{position:relative;z-index:1;min-width:0;overflow:hidden;border:1px solid rgba(168,121,255,.42);border-radius:12px;background:#050711;box-shadow:0 12px 42px rgba(0,0,0,.32),0 0 32px rgba(168,121,255,.13)}
+.demo-video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#050711}
+.demo-video-caption{position:absolute;left:14px;bottom:12px;padding:6px 9px;border:1px solid rgba(255,255,255,.14);border-radius:5px;background:rgba(5,7,17,.72);font:9px 'DM Mono';letter-spacing:1.2px;color:#e8e2ff;pointer-events:none}
+.demo-drive-link{display:inline-block;margin-top:5px;color:#c5a8ff;text-decoration:none}
+.demo-drive-link:hover{color:#fff}
+@media(max-width:760px){.demo-video-frame{width:100%}.demo-video-caption{font-size:8px}}
