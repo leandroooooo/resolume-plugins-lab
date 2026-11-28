@@ -247,3 +247,35 @@ body > :not(.ambient){
   body{animation:none}
   body::before,.ambient{animation:none}
 }
+
+
+/* Correção: movimento visível do fundo atmosférico */
+body::before{
+  position:fixed;
+  inset:-20%;
+  z-index:0;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 15% 25%,rgba(160,55,255,.42),transparent 32%),
+    radial-gradient(ellipse at 80% 20%,rgba(0,205,255,.34),transparent 34%),
+    radial-gradient(ellipse at 65% 78%,rgba(255,35,155,.30),transparent 33%),
+    radial-gradient(ellipse at 25% 82%,rgba(45,255,165,.24),transparent 30%);
+  background-size:160% 160%;
+  background-position:0% 50%;
+  opacity:.78;
+  filter:blur(48px) saturate(175%);
+  mix-blend-mode:screen;
+  transform:translate3d(0,0,0);
+  animation:siteColorFlow 18s ease-in-out infinite alternate;
+  will-change:background-position,transform;
+}
+@keyframes siteColorFlow{
+  0%{background-position:0% 20%;transform:translate3d(-5%, -2%, 0) scale(.96)}
+  25%{background-position:70% 0%;transform:translate3d(3%, 4%, 0) scale(1.08)}
+  50%{background-position:100% 75%;transform:translate3d(5%, -3%, 0) scale(1.02)}
+  75%{background-position:25% 100%;transform:translate3d(-3%, 5%, 0) scale(1.1)}
+  100%{background-position:0% 20%;transform:translate3d(2%, -4%, 0) scale(.98)}
+}
+@media(prefers-reduced-motion:reduce){
+  body::before{animation:none}
+}
