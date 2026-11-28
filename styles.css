@@ -141,3 +141,28 @@ body{background-size:180% 180%,180% 180%,180% 180%,42px 42px,42px 42px}
 .showcase-form .button:disabled{opacity:.65;cursor:wait}
 .showcase-status{min-height:18px;margin:0;color:#a5ffb7;font-size:12px;line-height:1.5}
 @media(max-width:760px){.showcase-section{padding-top:48px;padding-bottom:55px}.showcase-layout{grid-template-columns:1fr}.showcase-benefits,.showcase-form{padding:20px}.showcase-heading h2{font-size:27px}}
+
+
+/* Central de downloads */
+.downloads-section{padding-top:70px;padding-bottom:72px;border-top:1px solid var(--line)}
+.downloads-intro{max-width:760px;margin:-10px 0 25px;color:var(--muted);font-size:13px;line-height:1.8}
+.downloads-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.download-card{min-width:0;padding:23px;border:1px solid rgba(118,237,142,.2);border-radius:14px;background:linear-gradient(145deg,rgba(17,25,36,.96),rgba(10,15,25,.96));display:flex;flex-direction:column;align-items:flex-start}
+.download-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#76ed8e20;color:#a5ffb7;font-size:23px;margin-bottom:17px}
+.download-card h3{font-size:19px;margin:13px 0 8px}
+.download-card p{font-size:12px;line-height:1.8;color:var(--muted);margin:0 0 20px}
+.download-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:auto}
+.download-actions .button{font-size:11px;padding:11px 14px}
+.download-actions .text-link{font-size:11px}
+.downloads-footnote{font-size:11px;line-height:1.7;color:var(--muted);margin:20px 0 0}
+@media(max-width:850px){.downloads-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.downloads-section{padding-top:48px;padding-bottom:52px}.downloads-grid{grid-template-columns:1fr}.download-card{padding:20px}}
+
+/* Galeria da comunidade — estado inicial sem publicações */
+.community-gallery{padding-top:65px;padding-bottom:72px;border-top:1px solid var(--line)}
+.gallery-empty{max-width:760px;margin:0 auto;padding:34px 26px;text-align:center;border:1px dashed rgba(118,237,142,.35);border-radius:16px;background:linear-gradient(145deg,rgba(17,25,36,.78),rgba(10,15,25,.78))}
+.gallery-empty-mark{width:54px;height:54px;margin:0 auto 16px;display:grid;place-items:center;border-radius:16px;background:#76ed8e20;color:#a5ffb7;font-size:27px}
+.gallery-empty h3{font-size:20px;margin:0 0 9px}
+.gallery-empty p{max-width:590px;margin:0 auto 20px;color:var(--muted);font-size:12px;line-height:1.85}
+.gallery-empty>span{display:block;margin-top:17px;color:#a5ffb7;font:500 9px 'DM Mono',monospace;letter-spacing:1.4px}
+@media(max-width:560px){.community-gallery{padding-top:48px;padding-bottom:52px}.gallery-empty{padding:26px 18px}}
