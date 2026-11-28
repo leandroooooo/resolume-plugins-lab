@@ -22,6 +22,7 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav">
       <a href="#plugins" data-i18n="navPlugins">Plugins</a>
+      <a href="#divulgue">Divulgue</a>
       <a href="#about" data-i18n="navAbout">Sobre</a>
       <a href="https://www.instagram.com/leandrone_x/" target="_blank" rel="noopener">Instagram ↗</a>
       <a href="#support" data-i18n="navSupport">Apoie</a>
@@ -126,6 +127,50 @@
         </div>
       </section>
       <div class="coming-soon"><span>＋</span><div><b data-i18n="moreSoon">Mais ferramentas a caminho</b><p data-i18n="moreSoonText">Novos projetos serão adicionados conforme forem ficando prontos.</p></div></div>
+    </section>
+
+
+    <section class="showcase-section wrap" id="divulgue">
+      <div class="showcase-heading">
+        <div class="eyebrow">ESPAÇO DA COMUNIDADE</div>
+        <h2>Divulgue seu trabalho ou sua página aqui!</h2>
+        <p>Você cria visuais, trabalha como VJ, faz mapping, desenvolve ferramentas ou tem um projeto ligado ao audiovisual? Apresente seu trabalho para quem visita o Resolume Plugins Lab.</p>
+      </div>
+      <div class="showcase-layout">
+        <div class="showcase-benefits">
+          <div class="showcase-symbol">✦</div>
+          <h3>Seu trabalho merece ser conhecido.</h3>
+          <p>Envie seus dados e links. As divulgações serão avaliadas antes de aparecerem nesta página.</p>
+          <ul>
+            <li>Nome artístico ou nome do projeto</li>
+            <li>Uma breve apresentação</li>
+            <li>Instagram, YouTube, site ou portfólio</li>
+          </ul>
+          <span class="showcase-review">PUBLICAÇÃO MEDIANTE APROVAÇÃO</span>
+        </div>
+        <form class="showcase-form" id="showcaseForm">
+          <input type="hidden" name="_subject" value="Pedido de divulgação — Resolume Plugins Lab">
+          <input type="hidden" name="_template" value="table">
+          <label>Nome artístico ou projeto
+            <input type="text" name="project" maxlength="100" placeholder="Como seu trabalho deve aparecer?" required>
+          </label>
+          <label>Seu e-mail
+            <input type="email" name="email" maxlength="150" placeholder="voce@exemplo.com" required>
+          </label>
+          <label>Apresentação
+            <textarea name="description" rows="4" maxlength="700" placeholder="Conte brevemente o que você faz..." required></textarea>
+          </label>
+          <label>Instagram
+            <input type="url" name="instagram" maxlength="250" placeholder="https://instagram.com/seuperfil">
+          </label>
+          <label>YouTube ou portfólio / site
+            <input type="url" name="website" maxlength="250" placeholder="https://...">
+          </label>
+          <input class="feedback-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button button-primary" type="submit" id="showcaseSubmit">Enviar para avaliação ↗</button>
+          <p class="showcase-status" id="showcaseStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
 
     <section class="about-band" id="about">
