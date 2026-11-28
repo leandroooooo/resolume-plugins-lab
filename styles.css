@@ -394,3 +394,42 @@ body::before{
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Abertura cinematografica do Resolume Plugins Lab */
+@keyframes rplIntroMark{
+  0%{opacity:0;transform:translateY(22px) scale(.72) rotate(-9deg);filter:blur(12px) brightness(1.8)}
+  65%{opacity:1;transform:translateY(-3px) scale(1.06) rotate(1deg);filter:blur(0) brightness(1.35)}
+  100%{opacity:1;transform:translateY(0) scale(1) rotate(0);filter:blur(0) brightness(1)}
+}
+@keyframes rplIntroText{
+  from{opacity:0;transform:translateY(24px);filter:blur(7px)}
+  to{opacity:1;transform:translateY(0);filter:blur(0)}
+}
+@keyframes rplIntroArt{
+  0%{opacity:0;transform:translate3d(0,18px,0) scale(.94);filter:blur(9px)}
+  100%{opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0)}
+}
+@keyframes rplIntroGlow{
+  0%,100%{text-shadow:0 0 10px rgba(120,240,160,.18),0 0 24px rgba(168,121,255,.12)}
+  50%{text-shadow:0 0 18px rgba(120,240,160,.48),0 0 42px rgba(168,121,255,.3)}
+}
+@media (prefers-reduced-motion:no-preference){
+  .site-header .brand-mark{
+    animation:rplIntroMark .85s cubic-bezier(.2,.8,.2,1) both,rplIntroGlow 4.5s ease-in-out 1s infinite;
+  }
+  .hero-copy .eyebrow{animation:rplIntroText .65s .12s both}
+  .hero-copy h1{animation:rplIntroText .8s .28s both}
+  .hero-copy .hero-lead{animation:rplIntroText .75s .46s both}
+  .hero-copy .hero-actions{animation:rplIntroText .7s .62s both}
+  .hero-copy .hero-note{animation:rplIntroText .7s .78s both}
+  .hero-art{animation:rplIntroArt 1.15s .32s cubic-bezier(.2,.8,.2,1) both}
+  .stats{animation:rplIntroText .8s .78s both}
+  .hero-art .art-orbit{animation-duration:24s}
+}
+@media (prefers-reduced-motion:reduce){
+  .site-header .brand-mark,.hero-copy .eyebrow,.hero-copy h1,.hero-copy .hero-lead,
+  .hero-copy .hero-actions,.hero-copy .hero-note,.hero-art,.stats{
+    animation:none!important;filter:none!important;transform:none!important;opacity:1!important;
+  }
+}
