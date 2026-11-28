@@ -445,3 +445,16 @@ body::before{
 
 /* Player incorporado do Google Drive */
 .demo-video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:#050711}
+
+
+/* Aviso visual: MP3 Bridge ainda em construcao */
+.plugin-card-mp3 .plugin-meta [data-i18n="mp3Status"]{
+  color:#ff4545;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-shadow:0 0 10px rgba(255,45,45,.32);
+}
+.plugin-card-mp3 .plugin-meta .status-dot{
+  background:#ff4545;
+  box-shadow:0 0 10px rgba(255,45,45,.65);
+}
