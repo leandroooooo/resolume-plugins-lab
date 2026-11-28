@@ -87,3 +87,33 @@ if(feedbackForm){
   }
  });
 }
+
+
+const showcaseForm=document.getElementById("showcaseForm");
+if(showcaseForm){
+ const showcaseStatus=document.getElementById("showcaseStatus");
+ const showcaseSubmit=document.getElementById("showcaseSubmit");
+ showcaseForm.addEventListener("submit",async(event)=>{
+  event.preventDefault();
+  showcaseStatus.textContent="Enviando sua proposta...";
+  showcaseSubmit.disabled=true;
+  try{
+   const response=await fetch("https://formsubmit.co/ajax/leandrosantosss@gmail.com",{
+    method:"POST",
+    headers:{"Content-Type":"application/json","Accept":"application/json"},
+    body:JSON.stringify(Object.fromEntries(new FormData(showcaseForm)))
+   });
+   const result=await response.json();
+   if(result.success===true || result.success==="true"){
+    showcaseStatus.textContent="Proposta enviada! Ela será analisada antes de uma possível publicação.";
+    showcaseForm.reset();
+   }else{
+    showcaseStatus.textContent=result.message || "Não foi possível enviar. Tente novamente mais tarde.";
+   }
+  }catch(error){
+   showcaseStatus.textContent="Falha na conexão. Verifique sua internet e tente novamente.";
+  }finally{
+   showcaseSubmit.disabled=false;
+  }
+ });
+}
