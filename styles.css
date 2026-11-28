@@ -279,3 +279,118 @@ body::before{
 @media(prefers-reduced-motion:reduce){
   body::before{animation:none}
 }
+
+
+/* Acabamento visual: profundidade, microinterações e movimento VJ */
+:root{
+  --accent-violet:#a879ff;
+  --accent-cyan:#54dfff;
+  --accent-pink:#ff63c8;
+  --accent-green:#78f0a0;
+}
+::selection{background:rgba(168,121,255,.38);color:#fff}
+:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:4px}
+.site-header{
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.main-nav a{
+  position:relative;
+  transition:color .22s ease,opacity .22s ease;
+}
+.main-nav a:not([href*="instagram.com"])::after{
+  content:"";
+  position:absolute;
+  left:0;right:100%;bottom:-8px;
+  height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent-violet),var(--accent-cyan));
+  transition:right .24s ease;
+}
+.main-nav a:hover::after{right:0}
+.button,.top-coffee,.lang-button,.download-card,.plugin-card,.gallery-empty,
+.showcase-benefits,.showcase-form,.support-card{
+  transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background-color .28s ease;
+}
+.button-primary:hover,.top-coffee:hover{
+  box-shadow:0 10px 34px rgba(120,240,160,.28),0 0 22px rgba(84,223,255,.12);
+}
+.plugin-card:hover,.download-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(168,121,255,.42);
+  box-shadow:0 18px 48px rgba(0,0,0,.24),0 0 28px rgba(168,121,255,.08);
+}
+.plugin-visual,.download-icon,.demo-screen,.gallery-empty-mark{
+  transition:filter .3s ease,transform .3s ease,box-shadow .3s ease;
+}
+.plugin-card:hover .plugin-visual{filter:saturate(1.18) brightness(1.08)}
+.download-card:hover .download-icon{
+  transform:translateY(-3px) rotate(-5deg);
+  box-shadow:0 0 24px rgba(120,240,160,.18);
+}
+.panel-demo i{animation:panelShimmer 5s ease-in-out infinite alternate}
+.panel-demo i:nth-child(2n){animation-delay:-2.5s}
+.omt-signal i{animation:signalPulse 1.4s ease-in-out infinite alternate}
+.omt-signal i:nth-child(2n){animation-delay:-.7s}
+.mp3-wave i{animation:wavePulse 1.15s ease-in-out infinite alternate}
+.mp3-wave i:nth-child(3n){animation-delay:-.55s}
+.mp3-disc{animation:discFloat 8s ease-in-out infinite}
+.demo-glow{animation:demoGlow 12s ease-in-out infinite alternate}
+.demo-play{transition:transform .25s ease,box-shadow .25s ease}
+.demo-screen:hover .demo-play{transform:scale(1.1);box-shadow:0 0 48px rgba(120,240,160,.65)}
+.gallery-empty:hover{border-color:rgba(84,223,255,.48);box-shadow:0 12px 40px rgba(0,0,0,.2)}
+.showcase-symbol,.feedback-note-icon{box-shadow:0 0 28px rgba(120,240,160,.08)}
+/* Camadas de luz independentes para que o movimento do fundo seja perceptível */
+body::before{
+  background-size:190% 190%;
+  opacity:.9;
+  filter:blur(42px) saturate(185%);
+  animation:siteColorFlow 24s cubic-bezier(.45,0,.55,1) infinite alternate;
+}
+.ambient{
+  position:fixed;
+  z-index:0;
+  width:min(48vw,560px);
+  height:min(48vw,560px);
+  border-radius:50%;
+  pointer-events:none;
+  mix-blend-mode:screen;
+  filter:blur(115px);
+  will-change:transform;
+}
+.ambient-a{
+  top:8vh;right:-12vw;left:auto;
+  background:radial-gradient(circle,rgba(160,75,255,.5),rgba(160,75,255,0) 68%);
+  opacity:.42;
+  animation:ambientFloatA 19s ease-in-out infinite alternate;
+}
+.ambient-b{
+  top:48vh;left:-13vw;right:auto;
+  background:radial-gradient(circle,rgba(0,205,255,.42),rgba(0,205,255,0) 68%);
+  opacity:.38;
+  animation:ambientFloatB 23s ease-in-out infinite alternate;
+}
+@keyframes ambientFloatA{
+  0%{transform:translate3d(0,0,0) scale(.82)}
+  50%{transform:translate3d(-18vw,18vh,0) scale(1.18)}
+  100%{transform:translate3d(-5vw,34vh,0) scale(.92)}
+}
+@keyframes ambientFloatB{
+  0%{transform:translate3d(0,0,0) scale(1)}
+  50%{transform:translate3d(24vw,-16vh,0) scale(.82)}
+  100%{transform:translate3d(8vw,-32vh,0) scale(1.16)}
+}
+@keyframes panelShimmer{
+  from{filter:brightness(.82);box-shadow:inset 0 0 18px rgba(132,243,154,.18),0 0 8px rgba(121,236,144,.12)}
+  to{filter:brightness(1.22);box-shadow:inset 0 0 28px rgba(132,243,154,.34),0 0 20px rgba(121,236,144,.28)}
+}
+@keyframes signalPulse{from{opacity:.38;transform:scaleY(.72)}to{opacity:.95;transform:scaleY(1.08)}}
+@keyframes wavePulse{from{transform:scaleY(.48);opacity:.42}to{transform:scaleY(1.12);opacity:.9}}
+@keyframes discFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-7px) rotate(3deg)}}
+@keyframes demoGlow{0%{transform:translate3d(-10px,0,0) scale(.9);opacity:.1}100%{transform:translate3d(90px,25px,0) scale(1.2);opacity:.24}}
+@media(max-width:760px){
+  .plugin-card:hover,.download-card:hover{transform:none}
+  .ambient{width:75vw;height:75vw;filter:blur(90px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
