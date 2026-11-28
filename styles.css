@@ -442,3 +442,6 @@ body::before{
 .demo-drive-link{display:inline-block;margin-top:5px;color:#c5a8ff;text-decoration:none}
 .demo-drive-link:hover{color:#fff}
 @media(max-width:760px){.demo-video-frame{width:100%}.demo-video-caption{font-size:8px}}
+
+/* Player incorporado do Google Drive */
+.demo-video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:#050711}
