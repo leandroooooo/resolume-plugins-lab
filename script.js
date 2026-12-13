@@ -15,11 +15,12 @@ aboutEyebrow:"FEITO PARA A COMUNIDADE",aboutTitle:'Ferramentas úteis.<br><em>Co
 aboutText:"O Resolume Plugins Lab é um espaço independente para compartilhar plugins, ideias e recursos que ajudam VJs e profissionais de vídeo a criar experiências ao vivo. Os downloads são gratuitos; contribuições ajudam a manter o desenvolvimento.",
 supportEyebrow:"APOIO VOLUNTÁRIO",supportTitle:"Gostou de alguma ferramenta?",supportText:"Ajude a manter o desenvolvimento de plugins gratuitos para a comunidade VJ. Qualquer café faz diferença.",
 coffeeButton:"Pague um café ↗",supportFoot:"Apoiar é opcional. Todos os plugins gratuitos continuarão disponíveis sem pagamento.",
-navPlanos:"Planos",planosEyebrow:"PLANOS",planosTitulo:"Grátis pra conhecer. <em>Pro pra trabalhar.</em>",
-planosIntro:"As versões Lite continuam gratuitas e sem cadastro. O Pro existe pra quem usa no palco e não pode parar no meio do show.",
-planoFreeNome:"Versão gratuita",planoFreePreco:"pra sempre",planoFreeItem1:"Download direto, sem cadastro",planoFreeItem2:"Recursos essenciais de cada plugin",planoFreeItem3:"Correções de bugs",planoFreeCta:"Baixar grátis",
-planoProNome:"Licença Pro",planoProPreco:"pagamento único",planoProItem1:"Todos os plugins, sem limite de uso",planoProItem2:"Atualizações por 12 meses",planoProItem3:"Ativação em 2 máquinas",planoProItem4:"Suporte direto comigo",planoProCta:"Comprar acesso",planoProCtaAtivo:"Você é Pro — abrir downloads ↗",planoProNota:"Sem assinatura. Pagou uma vez, é seu.",
+navPlanos:"Planos",planosEyebrow:"PLANOS",planosTitulo:"Três plugins grátis. <em>Um à parte.</em>",
+planosIntro:"Máscara MultiPainel, OMT Receiver e MP3 Bridge continuam gratuitos e sem cadastro. O Active Glow é vendido separado, com licença própria.",
+planoFreeNome:"Plugins da comunidade",planoFreePreco:"pra sempre",planoFreeItem4:"Download direto, sem cadastro",planoFreeCta:"Baixar grátis",
+planoProPreco:"pagamento único",planoProItem1:"App externo que destaca os painéis ativos no Resolume",planoProItem2:"Licença enviada por e-mail",planoProItem3:"Ativação em 2 máquinas",planoProItem4:"Atualizações por 12 meses",planoProItem5:"Suporte direto comigo",planoProCta:"Comprar Active Glow",planoProCtaAtivo:"Você tem licença — abrir downloads ↗",planoProNota:"Sem assinatura. Pagou uma vez, é seu.",
 planosJaComprou:"Já comprou?",planosAtivar:"Ative sua licença ↗",
+glowDescription:"Realce visualmente as janelas e áreas da interface do Resolume Arena que estão em uso ou recebem cliques. Um aplicativo externo para facilitar a identificação dos painéis ativos.",glowBuy:"Comprar",glowActivate:"Já comprei — ativar licença ↗",glowNote:"Pagamento único pelo Gumroad. A licença chega por e-mail e é ativada na página de acesso.",
 pluginsVideoEyebrow:"RODANDO NO RESOLUME",pluginsVideoText:"Uma captura real, sem edição: composição, camadas e clipes abertos no Resolume Arena 7.22 no Windows.",pluginsVideoLink:"Ver as demonstrações ↘"
 },
 en:{
@@ -38,11 +39,12 @@ aboutEyebrow:"MADE FOR THE COMMUNITY",aboutTitle:'Useful tools.<br><em>Freely sh
 aboutText:"Resolume Plugins Lab is an independent space for sharing plugins, ideas and resources that help VJs and video professionals create live experiences. Downloads are free; contributions help keep development going.",
 supportEyebrow:"VOLUNTARY SUPPORT",supportTitle:"Enjoying a tool?",supportText:"Help us keep building free plugins for the VJ community. Every coffee makes a difference.",
 coffeeButton:"Buy a coffee ↗",supportFoot:"Support is optional. All free plugins remain available without payment.",
-navPlanos:"Pricing",planosEyebrow:"PRICING",planosTitulo:"Free to try. <em>Pro to work.</em>",
-planosIntro:"Lite versions stay free and require no sign-up. Pro is for people who run shows and cannot stop mid-set.",
-planoFreeNome:"Free version",planoFreePreco:"forever",planoFreeItem1:"Direct download, no sign-up",planoFreeItem2:"Core features of each plugin",planoFreeItem3:"Bug fixes",planoFreeCta:"Download free",
-planoProNome:"Pro license",planoProPreco:"one-time payment",planoProItem1:"All plugins, no usage limits",planoProItem2:"12 months of updates",planoProItem3:"Activation on 2 machines",planoProItem4:"Direct support from me",planoProCta:"Buy access",planoProCtaAtivo:"You are Pro — open downloads ↗",planoProNota:"No subscription. Pay once, keep it.",
+navPlanos:"Pricing",planosEyebrow:"PRICING",planosTitulo:"Three plugins free. <em>One on its own.</em>",
+planosIntro:"Máscara MultiPainel, OMT Receiver and MP3 Bridge stay free with no sign-up. Active Glow is sold separately, with its own license.",
+planoFreeNome:"Community plugins",planoFreePreco:"forever",planoFreeItem4:"Direct download, no sign-up",planoFreeCta:"Download free",
+planoProPreco:"one-time payment",planoProItem1:"External app that highlights the active panels in Resolume",planoProItem2:"License delivered by e-mail",planoProItem3:"Activation on 2 machines",planoProItem4:"12 months of updates",planoProItem5:"Direct support from me",planoProCta:"Buy Active Glow",planoProCtaAtivo:"You have a license — open downloads ↗",planoProNota:"No subscription. Pay once, keep it.",
 planosJaComprou:"Already bought?",planosAtivar:"Activate your license ↗",
+glowDescription:"Visually highlight the Resolume Arena windows and interface areas that are in use or receiving clicks. An external app that makes active panels obvious at a glance.",glowBuy:"Buy",glowActivate:"Already bought — activate license ↗",glowNote:"One-time payment via Gumroad. The license arrives by e-mail and is activated on the access page.",
 pluginsVideoEyebrow:"RUNNING IN RESOLUME",pluginsVideoText:"A real, unedited capture: composition, layers and clips open in Resolume Arena 7.22 on Windows.",pluginsVideoLink:"See the demonstrations ↘"
 }};
 let lang="pt";

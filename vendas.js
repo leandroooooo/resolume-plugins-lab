@@ -22,7 +22,7 @@ const LOJA = {
 
   /* Preço mostrado na página. É só texto: quem cobra é o Gumroad.
      Se mudar o preço lá, mude aqui também. */
-  preco: "R$ 10",
+  preco: "R$ 9,90",
 
   /* Página da biblioteca do comprador (onde ficam os arquivos comprados). */
   biblioteca: "https://gumroad.com/library",

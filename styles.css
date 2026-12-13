@@ -461,6 +461,14 @@ body::before{
 
 
 /* ==========================================================================
+   Card de destaque com vídeo (Active Glow)
+   ========================================================================== */
+.plugin-visual-video{position:relative;padding:0;background:#04070e}
+.plugin-visual-video .plugin-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.plugin-visual-video .visual-caption{z-index:2;padding:4px 8px;border-radius:5px;background:rgba(4,7,14,.6);text-shadow:0 1px 6px #000}
+.plugin-card .plugin-actions .button-primary{white-space:nowrap}
+
+/* ==========================================================================
    Bloco de vídeo dentro de "Plugins & ferramentas"
    ========================================================================== */
 .plugins-video{display:grid;grid-template-columns:1.45fr .55fr;gap:22px;align-items:center;margin:0 0 24px;padding:16px;border:1px solid rgba(118,237,142,.22);border-radius:16px;background:linear-gradient(120deg,#121728,#0f1524);position:relative;overflow:hidden}
@@ -495,6 +503,7 @@ body::before{
 .plano .button-quiet:hover{border-color:#78e88e88;color:#a5ffb7}
 .section-heading h2 em{font-style:normal;background:linear-gradient(90deg,#9affae,#68dff0);background-clip:text;-webkit-background-clip:text;color:transparent}
 .plano-nota{margin:0;text-align:center;font-size:10px;color:#778197}
+.plano-beta{font:500 9px 'DM Mono',monospace;letter-spacing:1px;color:#ffc36b;border:1px solid #ffc36b55;padding:2px 6px;border-radius:10px;vertical-align:1px}
 .planos-pe{margin-top:24px;text-align:center;font-size:12px;color:#8891a6}
 .planos-pe a{color:#a5ffb7;font-weight:700}
 
