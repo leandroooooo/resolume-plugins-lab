@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ative sua licença do Resolume Plugins Lab e libere os downloads da versão Pro.">
+  <meta name="theme-color" content="#080a12">
+  <meta name="robots" content="noindex">
+  <title>Ativar licença — Resolume Plugins Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pagina-acesso">
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Resolume Plugins Lab - início">
+      <span class="brand-mark">R<span>+</span></span>
+      <span class="brand-name">RESOLUME <b>PLUGINS LAB</b></span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="index.html#plugins">Plugins</a>
+      <a href="index.html#planos">Planos</a>
+    </nav>
+    <div class="header-actions">
+      <span class="badge-pro" data-licenciado hidden>PRO ATIVO</span>
+      <a class="top-coffee" href="index.html#planos"><span>★</span> Ver planos</a>
+    </div>
+  </header>
+
+  <main class="acesso wrap">
+    <div class="acesso-head">
+      <div class="eyebrow">ÁREA DO COMPRADOR</div>
+      <h1>Ative sua <em>licença.</em></h1>
+      <p>Cole a chave que chegou no seu e-mail depois do pagamento. A licença fica salva neste navegador — você não precisa colar de novo toda vez.</p>
+    </div>
+
+    <div class="acesso-grid">
+      <section class="acesso-card" aria-labelledby="tituloAtivacao">
+        <h2 id="tituloAtivacao">Chave de licença</h2>
+
+        <div id="licencaInativa">
+          <form id="formLicenca" novalidate>
+            <label class="campo">
+              <span>Sua chave</span>
+              <input id="campoLicenca" type="text" name="chave" autocomplete="off" spellcheck="false"
+                     placeholder="00000000-00000000-00000000-00000000"
+                     aria-describedby="ajudaChave">
+            </label>
+            <p class="ajuda" id="ajudaChave">Aceita o formato com ou sem hífens. Espaços e maiúsculas não importam.</p>
+            <button class="button button-primary" type="submit" id="botaoAtivar">Ativar licença</button>
+          </form>
+        </div>
+
+        <div id="licencaAtiva" hidden>
+          <div class="licenca-box">
+            <div class="licenca-linha">
+              <span>Licença</span>
+              <strong data-licenca-produto>—</strong>
+            </div>
+            <div class="licenca-linha">
+              <span>E-mail</span>
+              <strong data-licenca-email>—</strong>
+            </div>
+          </div>
+          <div class="acesso-acoes">
+            <a class="button button-primary" data-pro-download href="index.html#plugins">Abrir meus downloads ↗</a>
+            <a class="button button-quiet" href="index.html#downloads">Baixar versão Lite</a>
+          </div>
+          <button class="text-link botao-sair" type="button" id="botaoSair">Remover licença desta máquina</button>
+        </div>
+
+        <p class="status-licenca" id="statusLicenca" role="status" aria-live="polite"></p>
+      </section>
+
+      <aside class="acesso-lado">
+        <h2>Onde está minha chave?</h2>
+        <ol class="passos">
+          <li><b>1.</b> O pagamento é aprovado na plataforma (Gumroad).</li>
+          <li><b>2.</b> Em segundos chega um e-mail com o arquivo <em>e</em> com a chave de licença.</li>
+          <li><b>3.</b> Cole a chave aqui. A partir daí o site mostra os atalhos da versão Pro.</li>
+        </ol>
+        <p class="ajuda">Não achou o e-mail? Confira spam e a aba Promoções. Se nada aparecer, me chame que eu resolvo na mão.</p>
+        <a class="text-link" href="mailto:leandrosantosss@gmail.com?subject=Problema%20com%20minha%20licen%C3%A7a">Falar comigo sobre a licença ↗</a>
+      </aside>
+    </div>
+
+    <section class="acesso-faq">
+      <h2>Perguntas rápidas</h2>
+      <details>
+        <summary>Posso usar em mais de uma máquina?</summary>
+        <p>Sim. O limite padrão é de 2 máquinas por licença, pensado para o notebook e a máquina do show. Se precisar de mais, me chama.</p>
+      </details>
+      <details>
+        <summary>A licença expira?</summary>
+        <p>Não. O que expira é o período de atualizações gratuitas. A versão que você comprou continua sua para sempre.</p>
+      </details>
+      <details>
+        <summary>Perdi a chave. E agora?</summary>
+        <p>A chave também fica na sua biblioteca na plataforma de compra, junto com o arquivo. E o e-mail de confirmação guarda tudo.</p>
+      </details>
+      <details>
+        <summary>E a versão grátis?</summary>
+        <p>Continua gratuita e sem cadastro, exatamente como está na página inicial. A licença só serve para destravar os recursos da versão Pro.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="brand brand-small" href="index.html"><span class="brand-mark">R<span>+</span></span><span class="brand-name">RESOLUME <b>PLUGINS LAB</b></span></a>
+    <div class="footer-links"><a href="index.html">Início</a><a href="https://www.instagram.com/leandrone_x/" target="_blank" rel="noopener">Instagram ↗</a></div>
+    <span>© <span id="ano">2026</span> Resolume Plugins Lab</span>
+  </footer>
+
+  <script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
+  <script src="vendas.js"></script>
+</body>
+</html>

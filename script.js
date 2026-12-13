@@ -8,13 +8,19 @@ collection:"COLEÇÃO",pluginsTitle:"Plugins & ferramentas",featured:"PROJETO EM
 pluginDescription:"Crie máscaras com várias formas para simular múltiplos painéis dentro de uma única saída. Desenvolvido para fluxos de trabalho visuais com Resolume.",
 viewProject:"Ver projeto no GitHub ↗",sourceCode:"Código-fonte",releaseNote:"O download da versão compilada será adicionado aqui quando estiver publicado em Releases.",
 omtStatus:"NOVO PROJETO",omtDescription:"Receba no Resolume Arena o sinal de vídeo enviado por um transmissor compatível com OMT, como o emissor do vMix. O plugin funciona como uma fonte (Source) independente.",omtProject:"Ver projeto no GitHub ↗",omtNote:"Projeto funcional, testado no Resolume Arena 7.22. Consulte o repositório para os arquivos e instruções de compilação.",mp3Status:"BETA FUNCIONAL",mp3Description:"Carregue um arquivo MP3 no editor do efeito VST2 e envie sua reprodução pela saída de áudio do Resolume. Testado com sucesso no Arena; versão ainda em beta.",mp3Project:"Ver projeto no GitHub ↗",mp3Build:"Compilações beta ↗",mp3Note:"Este plugin funciona como efeito de áudio VST2, não como Source independente. As compilações beta ficam disponíveis na página de Actions.",
-demoEyebrow:"VEJA EM AÇÃO",demoTitle:"Demonstrações dos plugins",demoComing:"MÁSCARA MULTIPAINEL EM AÇÃO",
-demoText:"Veja 40 segundos de demonstração do Máscara MultiPainel funcionando no Resolume Arena.",demoHint:"Abrir vídeo no Google Drive ↗",
+demoEyebrow:"VEJA EM AÇÃO",demoTitle:"Demonstrações dos plugins",demoComing:"O PLUGIN EM AÇÃO NO ARENA 7.22",
+demoText:"Trinta e um segundos de captura direta da tela: composição aberta, camadas, clipes e o plugin trabalhando junto, do jeito que roda no show.",demoHint:"Baixar este vídeo ↗",
 moreSoon:"Mais ferramentas a caminho",moreSoonText:"Novos projetos serão adicionados conforme forem ficando prontos.",
 aboutEyebrow:"FEITO PARA A COMUNIDADE",aboutTitle:'Ferramentas úteis.<br><em>Compartilhadas livremente.</em>',
 aboutText:"O Resolume Plugins Lab é um espaço independente para compartilhar plugins, ideias e recursos que ajudam VJs e profissionais de vídeo a criar experiências ao vivo. Os downloads são gratuitos; contribuições ajudam a manter o desenvolvimento.",
 supportEyebrow:"APOIO VOLUNTÁRIO",supportTitle:"Gostou de alguma ferramenta?",supportText:"Ajude a manter o desenvolvimento de plugins gratuitos para a comunidade VJ. Qualquer café faz diferença.",
-coffeeButton:"Pague um café ↗",supportFoot:"Apoiar é opcional. Todos os plugins gratuitos continuarão disponíveis sem pagamento."
+coffeeButton:"Pague um café ↗",supportFoot:"Apoiar é opcional. Todos os plugins gratuitos continuarão disponíveis sem pagamento.",
+navPlanos:"Planos",planosEyebrow:"PLANOS",planosTitulo:"Grátis pra conhecer. <em>Pro pra trabalhar.</em>",
+planosIntro:"As versões Lite continuam gratuitas e sem cadastro. O Pro existe pra quem usa no palco e não pode parar no meio do show.",
+planoFreeNome:"Versão gratuita",planoFreePreco:"pra sempre",planoFreeItem1:"Download direto, sem cadastro",planoFreeItem2:"Recursos essenciais de cada plugin",planoFreeItem3:"Correções de bugs",planoFreeCta:"Baixar grátis",
+planoProNome:"Licença Pro",planoProPreco:"pagamento único",planoProItem1:"Todos os plugins, sem limite de uso",planoProItem2:"Atualizações por 12 meses",planoProItem3:"Ativação em 2 máquinas",planoProItem4:"Suporte direto comigo",planoProCta:"Comprar acesso",planoProCtaAtivo:"Você é Pro — abrir downloads ↗",planoProNota:"Sem assinatura. Pagou uma vez, é seu.",
+planosJaComprou:"Já comprou?",planosAtivar:"Ative sua licença ↗",
+pluginsVideoEyebrow:"RODANDO NO RESOLUME",pluginsVideoText:"Uma captura real, sem edição: composição, camadas e clipes abertos no Resolume Arena 7.22 no Windows.",pluginsVideoLink:"Ver as demonstrações ↘"
 },
 en:{
 navPlugins:"Plugins",navAbout:"About",navSupport:"Support",eyebrow:"CREATIVE TOOLS FOR VJs",
@@ -25,13 +31,19 @@ collection:"COLLECTION",pluginsTitle:"Plugins & tools",featured:"FEATURED PROJEC
 pluginDescription:"Create multi-shape masks to simulate multiple panels inside a single output. Designed for visual workflows with Resolume.",
 viewProject:"View project on GitHub ↗",sourceCode:"Source code",releaseNote:"The compiled download will be added here when it is published in Releases.",
 omtStatus:"NEW PROJECT",omtDescription:"Receive video in Resolume Arena from an OMT-compatible transmitter, such as the vMix OMT sender. The plugin works as an independent Source.",omtProject:"View project on GitHub ↗",omtNote:"Working project, tested in Resolume Arena 7.22. Visit the repository for files and build instructions.",mp3Status:"FUNCTIONAL BETA",mp3Description:"Load an MP3 in the VST2 effect editor and route its playback through Resolume’s audio output. Tested successfully in Arena; still a beta build.",mp3Project:"View project on GitHub ↗",mp3Build:"Beta builds ↗",mp3Note:"This plugin works as a VST2 audio effect, not as an independent Source. Beta builds are available on the Actions page.",
-demoEyebrow:"SEE IT IN ACTION",demoTitle:"Plugin demonstrations",demoComing:"MÁSCARA MULTIPAINEL IN ACTION",
-demoText:"Watch a 40-second demonstration of Máscara MultiPainel running in Resolume Arena.",demoHint:"Open video on Google Drive ↗",
+demoEyebrow:"SEE IT IN ACTION",demoTitle:"Plugin demonstrations",demoComing:"THE PLUGIN RUNNING IN ARENA 7.22",
+demoText:"Thirty-one seconds of direct screen capture: open composition, layers, clips and the plugin working alongside them, just like it runs at a show.",demoHint:"Download this video ↗",
 moreSoon:"More tools are on the way",moreSoonText:"New projects will be added as they become ready.",
 aboutEyebrow:"MADE FOR THE COMMUNITY",aboutTitle:'Useful tools.<br><em>Freely shared.</em>',
 aboutText:"Resolume Plugins Lab is an independent space for sharing plugins, ideas and resources that help VJs and video professionals create live experiences. Downloads are free; contributions help keep development going.",
 supportEyebrow:"VOLUNTARY SUPPORT",supportTitle:"Enjoying a tool?",supportText:"Help us keep building free plugins for the VJ community. Every coffee makes a difference.",
-coffeeButton:"Buy a coffee ↗",supportFoot:"Support is optional. All free plugins remain available without payment."
+coffeeButton:"Buy a coffee ↗",supportFoot:"Support is optional. All free plugins remain available without payment.",
+navPlanos:"Pricing",planosEyebrow:"PRICING",planosTitulo:"Free to try. <em>Pro to work.</em>",
+planosIntro:"Lite versions stay free and require no sign-up. Pro is for people who run shows and cannot stop mid-set.",
+planoFreeNome:"Free version",planoFreePreco:"forever",planoFreeItem1:"Direct download, no sign-up",planoFreeItem2:"Core features of each plugin",planoFreeItem3:"Bug fixes",planoFreeCta:"Download free",
+planoProNome:"Pro license",planoProPreco:"one-time payment",planoProItem1:"All plugins, no usage limits",planoProItem2:"12 months of updates",planoProItem3:"Activation on 2 machines",planoProItem4:"Direct support from me",planoProCta:"Buy access",planoProCtaAtivo:"You are Pro — open downloads ↗",planoProNota:"No subscription. Pay once, keep it.",
+planosJaComprou:"Already bought?",planosAtivar:"Activate your license ↗",
+pluginsVideoEyebrow:"RUNNING IN RESOLUME",pluginsVideoText:"A real, unedited capture: composition, layers and clips open in Resolume Arena 7.22 on Windows.",pluginsVideoLink:"See the demonstrations ↘"
 }};
 let lang="pt";
 const toggle=document.getElementById("langToggle");
