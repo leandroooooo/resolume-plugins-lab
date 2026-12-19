@@ -175,7 +175,8 @@ if(showcaseForm){
    const slide=Math.min(3,Math.floor(passed*4)+1);
    story.style.setProperty("--story-progress",passed.toFixed(4));
    pin.style.setProperty("--story-progress",passed.toFixed(4));
-   track.style.setProperty("--story-progress",passed.toFixed(4));\n   track.style.transform="translate3d(-"+(passed*75).toFixed(3)+"%,0,0)";
+   track.style.setProperty("--story-progress",passed.toFixed(4));
+   track.style.transform="translate3d(-"+(passed*75).toFixed(3)+"%,0,0)";
    fill.style.transform="scaleX("+passed+")";
    index.textContent=String(slide).padStart(2,"0")+" / 04";
  }
