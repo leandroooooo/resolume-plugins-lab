@@ -14,6 +14,10 @@
 </head>
 <body>
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="color-orbit" aria-hidden="true">
+    <div class="color-orbit-core" id="colorOrbitCore"></div>
+  </div>
+  <div class="page-theme-tint" id="pageThemeTint" aria-hidden="true"></div>
   <header class="site-header wrap">
     <a class="brand" href="#top" aria-label="Resolume Plugins Lab - início">
       <span class="brand-mark">R<span>+</span></span>
@@ -61,13 +65,40 @@
       <div><strong>∞</strong><span data-i18n="statThree">ideias para experimentar</span></div>
     </section>
 
+    <section class="spotlight wrap" aria-label="Destaques em rotação">
+      <div class="spotlight-head">
+        <div class="eyebrow"><span class="pulse"></span><span>NO PALCO AGORA</span></div>
+        <div class="spotlight-dots" id="spotDots" aria-label="Navegação do destaque"></div>
+      </div>
+      <div class="spotlight-stage" id="spotStage">
+        <button class="spot-nav prev" id="spotPrev" type="button" aria-label="Anterior">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 5 8 12l7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="spot-card" id="spotCard" href="#plugins">
+          <div class="spot-media" id="spotMedia">
+            <div class="spot-glow" id="spotGlow"></div>
+            <div class="spot-visual" id="spotVisual"></div>
+          </div>
+          <div class="spot-copy">
+            <span class="spot-kicker" id="spotKicker">DESTAQUE</span>
+            <h2 id="spotTitle">Active Glow</h2>
+            <p id="spotText">Realce visualmente os painéis ativos no Resolume Arena.</p>
+            <span class="spot-cta" id="spotCta">Ver projeto <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+        <button class="spot-nav next" id="spotNext" type="button" aria-label="Próximo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>
+
     <section class="section wrap" id="plugins">
       <div class="section-heading">
         <div><div class="eyebrow" data-i18n="collection">COLEÇÃO</div><h2 data-i18n="pluginsTitle">Plugins & ferramentas</h2></div>
         <span class="section-count">04 / 04</span>
       </div>
 
-      <article class="plugin-card">
+      <article class="plugin-card" data-theme="glow">
         <div class="plugin-visual plugin-visual-video">
           <video class="plugin-video" autoplay muted loop playsinline preload="metadata" aria-label="Active Glow destacando os painéis ativos no Resolume Arena 7.22">
             <source src="demo-takelight.mp4" type="video/mp4">
@@ -86,7 +117,7 @@
           <p class="small-note" data-i18n="glowNote">Pagamento único pelo Gumroad. A licença chega por e-mail e é ativada na página de acesso.</p>
         </div>
       </article>
-      <article class="plugin-card">
+      <article class="plugin-card" data-theme="multi">
         <div class="plugin-visual">
           <div class="panel-demo"><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <span class="visual-caption">MULTI OUTPUT / MASKING</span>
@@ -104,7 +135,7 @@
         </div>
       </article>
 
-      <article class="plugin-card plugin-card-secondary">
+      <article class="plugin-card plugin-card-secondary" data-theme="omt">
         <div class="plugin-visual omt-visual" aria-label="Ilustração de sinal de vídeo OMT chegando ao Resolume">
           <div class="omt-signal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="omt-screen"><span>OMT</span><small>VIDEO INPUT</small></div>
@@ -123,7 +154,7 @@
         </div>
       </article>
 
-      <article class="plugin-card plugin-card-mp3">
+      <article class="plugin-card plugin-card-mp3" data-theme="mp3">
         <div class="plugin-visual mp3-visual" aria-label="Ilustração de um arquivo MP3 e ondas sonoras">
           <div class="mp3-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="mp3-disc"><span>MP3</span><small>BRIDGE</small></div>

@@ -131,3 +131,173 @@ if(showcaseForm){
   }
  });
 }
+
+
+/* =========================
+   SPOTLIGHT CAROUSEL + COLOR SYNC
+   ========================= */
+(function(){
+  const items = [
+    {
+      key: 'glow',
+      kicker: 'PROJETO EM DESTAQUE',
+      title: 'Active Glow',
+      text: 'Realce visualmente os painéis ativos no Resolume Arena. Feito para enxergar rápido o que está em uso no palco.',
+      cta: 'Ver o Active Glow',
+      href: '#plugins',
+      theme: {a:'255,170,70', b:'255,90,140', c:'255,220,120'},
+      visual: () => `<video autoplay muted loop playsinline preload="metadata" aria-label="Active Glow">
+          <source src="demo-takelight.mp4" type="video/mp4">
+        </video>`
+    },
+    {
+      key: 'multi',
+      kicker: 'WINDOWS · FFGL',
+      title: 'Máscara MultiPainel',
+      text: 'Crie máscaras com várias formas para simular múltiplos painéis dentro de uma única saída no Resolume.',
+      cta: 'Ver o MultiPainel',
+      href: '#plugins',
+      theme: {a:'120,255,160', b:'70,210,140', c:'120,255,210'},
+      visual: () => `<div class="spot-art"><div class="panel-demo"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>`
+    },
+    {
+      key: 'omt',
+      kicker: 'NETWORK VIDEO · SOURCE',
+      title: 'OMT Receiver',
+      text: 'Receba vídeo via OMT no Resolume Arena como uma fonte independente, pronto para fluxos ao vivo.',
+      cta: 'Ver o OMT Receiver',
+      href: '#plugins',
+      theme: {a:'80,220,255', b:'90,120,255', c:'140,255,235'},
+      visual: () => `<div class="spot-art" aria-hidden="true">
+          <div class="omt-signal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="omt-screen"><span>OMT</span><small>VIDEO INPUT</small></div>
+        </div>`
+    },
+    {
+      key: 'mp3',
+      kicker: 'VST2 · EM CONSTRUÇÃO',
+      title: 'MP3 Bridge',
+      text: 'Plugin em desenvolvimento para levar arquivos MP3 para dentro do fluxo de áudio do Resolume.',
+      cta: 'Ver o MP3 Bridge',
+      href: '#plugins',
+      theme: {a:'255,210,90', b:'255,120,90', c:'255,240,150'},
+      visual: () => `<div class="spot-art" aria-hidden="true">
+          <div class="mp3-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="mp3-disc"><span>MP3</span><small>BRIDGE</small></div>
+        </div>`
+    }
+  ];
+
+  const stage = document.getElementById('spotStage');
+  const card = document.getElementById('spotCard');
+  const visual = document.getElementById('spotVisual');
+  const kicker = document.getElementById('spotKicker');
+  const title = document.getElementById('spotTitle');
+  const text = document.getElementById('spotText');
+  const cta = document.getElementById('spotCta');
+  const dotsWrap = document.getElementById('spotDots');
+  const prev = document.getElementById('spotPrev');
+  const next = document.getElementById('spotNext');
+  if (!stage || !card || !visual) return;
+
+  let index = 0;
+  let timer = null;
+  let hovering = false;
+
+  function applyTheme(theme){
+    const root = document.documentElement.style;
+    root.setProperty('--theme-a', theme.a);
+    root.setProperty('--theme-b', theme.b);
+    root.setProperty('--theme-c', theme.c);
+    // move the glow core slightly per theme for a living background
+    const core = document.getElementById('colorOrbitCore');
+    if (core){
+      const positions = {
+        '255,170,70': ['62%','14%'],
+        '120,255,160': ['35%','18%'],
+        '80,220,255': ['70%','48%'],
+        '255,210,90': ['28%','52%']
+      };
+      const pos = positions[theme.a] || ['58%','20%'];
+      core.style.left = pos[0];
+      core.style.top = pos[1];
+    }
+  }
+
+  function renderDots(){
+    dotsWrap.innerHTML = items.map((_, i) => `<button type="button" class="spot-dot ${i===index?'active':''}" data-spot="${i}" aria-label="Ir para destaque ${i+1}"></button>`).join('');
+    dotsWrap.querySelectorAll('[data-spot]').forEach(btn => btn.addEventListener('click', () => {
+      goTo(+btn.dataset.spot, true);
+      restart();
+    }));
+  }
+
+  function setContent(i, animate){
+    const item = items[i];
+    const update = () => {
+      kicker.textContent = item.kicker;
+      title.textContent = item.title;
+      text.textContent = item.text;
+      cta.innerHTML = item.cta + ' <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      card.href = item.href;
+      visual.innerHTML = item.visual();
+      applyTheme(item.theme);
+      renderDots();
+      visual.classList.remove('is-out','is-in');
+    };
+
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (animate && !reduce){
+      visual.classList.add('is-out');
+      setTimeout(() => {
+        update();
+        visual.classList.add('is-in');
+        requestAnimationFrame(() => requestAnimationFrame(() => visual.classList.remove('is-in')));
+      }, 220);
+    } else {
+      update();
+    }
+  }
+
+  function goTo(i, animate){
+    index = (i + items.length) % items.length;
+    setContent(index, animate);
+  }
+  function step(dir){ goTo(index + dir, true); }
+  function stop(){ if (timer){ clearInterval(timer); timer = null; } }
+  function start(){
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    stop();
+    timer = setInterval(() => {
+      if (document.hidden || hovering) return;
+      step(1);
+    }, 3400);
+  }
+  function restart(){ stop(); start(); }
+
+  prev && prev.addEventListener('click', () => { step(-1); restart(); });
+  next && next.addEventListener('click', () => { step(1); restart(); });
+  stage.addEventListener('mouseenter', () => { hovering = true; });
+  stage.addEventListener('mouseleave', () => { hovering = false; });
+  stage.addEventListener('focusin', () => { hovering = true; });
+  stage.addEventListener('focusout', () => { hovering = false; });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else start(); });
+
+  // sync theme when user scrolls to a plugin card
+  const themedCards = Array.from(document.querySelectorAll('[data-theme]'));
+  const themeMap = {glow:items[0].theme, multi:items[1].theme, omt:items[2].theme, mp3:items[3].theme};
+  if ('IntersectionObserver' in window && themedCards.length){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){
+          const key = entry.target.getAttribute('data-theme');
+          if (themeMap[key]) applyTheme(themeMap[key]);
+        }
+      });
+    }, {threshold: 0.45});
+    themedCards.forEach(c => io.observe(c));
+  }
+
+  goTo(0, false);
+  start();
+})();
