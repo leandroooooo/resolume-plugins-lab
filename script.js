@@ -168,14 +168,14 @@ if(showcaseForm){
  let ticking=false;
  function update(){
    ticking=false;
-   if(mobile.matches||reduced){story.style.removeProperty("--story-progress");pin.style.removeProperty("--story-progress");return;}
+   if(mobile.matches||reduced){story.style.removeProperty("--story-progress");pin.style.removeProperty("--story-progress");track.style.transform="none";return;}
    const rect=story.getBoundingClientRect();
    const travel=story.offsetHeight-pin.offsetHeight;
    const passed=Math.min(1,Math.max(0,-rect.top/Math.max(1,travel)));
    const slide=Math.min(3,Math.floor(passed*4)+1);
    story.style.setProperty("--story-progress",passed.toFixed(4));
    pin.style.setProperty("--story-progress",passed.toFixed(4));
-   track.style.setProperty("--story-progress",passed.toFixed(4));
+   track.style.setProperty("--story-progress",passed.toFixed(4));\n   track.style.transform="translate3d(-"+(passed*75).toFixed(3)+"%,0,0)";
    fill.style.transform="scaleX("+passed+")";
    index.textContent=String(slide).padStart(2,"0")+" / 04";
  }
